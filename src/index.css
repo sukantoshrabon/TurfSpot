@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, "Inter", sans-serif;
+  --color-primary: #1B5E20;
+  --color-accent: #FF6F00;
+  --color-accent-hover: #e65b00;
+}
+

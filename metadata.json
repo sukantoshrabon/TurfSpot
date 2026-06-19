@@ -1,0 +1,6 @@
+{
+  "name": "TurfBook",
+  "description": "Football Turf Booking Website for TurfBook rental business in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,408 @@
+/**
+ * TurfBook Public Stylesheet
+ * Crafted modern design with a rich turf green (#1B5E20) and amber accents (#FF6F00)
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #1B5E20;      /* Deep green */
+    --primary-dark: #0F3813;
+    --accent-color: #FF6F00;       /* Vibrant orange/amber */
+    --accent-hover: #E65F00;
+    --background-color: #FAFAFA;   /* Off-white */
+    --card-bg: #FFFFFF;
+    --text-color: #212121;
+    --text-muted: #666666;
+    --border-color: #E0E0E0;
+    --error-color: #D32F2F;
+    --success-bg: #E8F5E9;
+    --success-text: #2E7D32;
+    --font-stack: 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-stack);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--accent-color);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header / Navbar */
+header {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: var(--accent-color);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #424242;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 70vh;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: url('images/turf-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+}
+
+/* Image fallback overlay if the hero image isn't loaded yet.
+   Creates a gorgeous, deep football pitch overlay gradient */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(27, 94, 32, 0.9) 0%, rgba(15, 56, 19, 0.95) 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    padding: 0 20px;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.hero-tagline {
+    font-size: 20px;
+    font-weight: 300;
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: #FFFFFF;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 111, 0, 0.4);
+    transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.btn-cta:hover {
+    background-color: var(--accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 111, 0, 0.5);
+    color: #FFFFFF;
+}
+
+/* Section Title */
+.section-title {
+    text-align: center;
+    margin: 60px 0 40px 0;
+    position: relative;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    color: var(--primary-dark);
+}
+
+.section-title p {
+    color: var(--text-muted);
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent-color);
+    margin: 15px auto 0 auto;
+    border-radius: 2px;
+}
+
+/* Pricing Section */
+.pricing-cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 30px;
+    flex: 1;
+    max-width: 400px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--border-color);
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card .shift-type {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 22px;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.card .time {
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.card .price {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+
+.card .price span {
+    font-size: 16px;
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+.pricing-notes {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* Booking Section */
+.booking-section {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    border: 1px solid var(--border-color);
+    max-width: 700px;
+    margin: 0 auto 80px auto;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #424242;
+    font-size: 14px;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 15px;
+    font-family: inherit;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: #FAFAFA;
+    transition: all 0.2s ease;
+    color: var(--text-color);
+}
+
+.form-group input:focus, .form-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(27, 94, 32, 0.1);
+}
+
+.form-group input.border-red-500, .form-group select.border-red-500 {
+    border-color: var(--error-color);
+    background-color: #FFFDE7;
+}
+
+.alert-error {
+    background-color: #FFEBEE;
+    color: #C62828;
+    padding: 14px 18px;
+    border-radius: 8px;
+    border-left: 4px solid var(--error-color);
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.alert-success {
+    background-color: var(--success-bg);
+    color: var(--success-text);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    border: 12px;
+}
+
+.alert-success .success-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.alert-success h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.alert-success p {
+    font-weight: 300;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Footer */
+footer {
+    background-color: #1A1A1A;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 40px 0 20px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer-content {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 30px;
+    margin-bottom: 20px;
+}
+
+.footer-title {
+    color: #FFFFFF;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-title span {
+    color: var(--accent-color);
+}
+
+.footer-admin-link {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 12px;
+    margin-top: 15px;
+    display: inline-block;
+}
+
+.footer-admin-link:hover {
+    color: #FFFFFF;
+}
+
+/* Responsive Grid stacking */
+@media (max-width: 768px) {
+    .pricing-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 100%;
+    }
+    .hero-title {
+        font-size: 36px;
+    }
+    .hero-tagline {
+        font-size: 16px;
+    }
+    .booking-section {
+        padding: 25px 20px;
+    }
+}
