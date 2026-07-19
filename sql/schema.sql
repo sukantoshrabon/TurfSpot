@@ -1,8 +1,8 @@
--- SQL Schema for TurfBook Multi-Vendor Football Turf Platform
--- Run this schema in your MySQL client (phpMyAdmin, XAMPP, etc.) to set up TurfBook tables.
+-- SQL Schema for TurfSpot Multi-Vendor Football Turf Platform
+-- Run this schema in your MySQL client (phpMyAdmin, XAMPP, etc.) to set up TurfSpot tables.
 
-CREATE DATABASE IF NOT EXISTS `turfbook` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE `turfbook`;
+CREATE DATABASE IF NOT EXISTS `TurfSpot` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE `TurfSpot`;
 
 -- 1. ADMInS TABLE (Super Admin)
 CREATE TABLE IF NOT EXISTS `admins` (
@@ -72,9 +72,9 @@ ON DUPLICATE KEY UPDATE `password_hash`=VALUES(`password_hash`);
 -- Seed Owners (Passwords are all 'owner123')
 -- Hash generated using password_hash('owner123', PASSWORD_DEFAULT)
 INSERT INTO `owners` (`id`, `username`, `password_hash`, `name`, `contact`) VALUES
-(1, 'mehedi', '$2y$10$0GqS7O68eC.R5pLCH7jIguAnW7rE42n/S00Iiea/wD1T7GzE3fV3i', 'Jubayer Hasan Munna', '01712345678'),
-(2, 'kazi', '$2y$10$0GqS7O68eC.R5pLCH7jIguAnW7rE42n/S00Iiea/wD1T7GzE3fV3i', 'Jubayer Hasan Munna', '01811987654'),
-(3, 'sadman', '$2y$10$0GqS7O68eC.R5pLCH7jIguAnW7rE42n/S00Iiea/wD1T7GzE3fV3i', 'Tanvirul Islam Tanim', '01944556677')
+(1, 'mehedi', '$2y$10$0GqS7O68eC.R5pLCH7jIguAnW7rE42n/S00Iiea/wD1T7GzE3fV3i', 'Ratul Chakraborty', '01644902890'),
+(2, 'kazi', '$2y$10$0GqS7O68eC.R5pLCH7jIguAnW7rE42n/S00Iiea/wD1T7GzE3fV3i', 'Sukanto Biswas Shrabon', '01606435569'),
+(3, 'sadman', '$2y$10$0GqS7O68eC.R5pLCH7jIguAnW7rE42n/S00Iiea/wD1T7GzE3fV3i', 'Ratul Chakraboorty', '01644902890')
 ON DUPLICATE KEY UPDATE `username`=VALUES(`username`);
 
 -- Seed Turfs for multiple owners/complexes

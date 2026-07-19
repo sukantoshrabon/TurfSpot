@@ -1,0 +1,36 @@
+[
+  {
+    "username": "admin",
+    "password_hash": "admin123",
+    "role": "admin",
+    "name": "System Administrator"
+  },
+  {
+    "username": "owner_goal",
+    "password_hash": "owner123",
+    "role": "owner",
+    "name": "Sukanto Shrabon",
+    "owned_venue_id": "goal_station"
+  },
+  {
+    "username": "owner_sports",
+    "password_hash": "owner123",
+    "role": "owner",
+    "name": "Ratul Chakraborty",
+    "owned_venue_id": "sports_world"
+  },
+  {
+    "username": "owner_indoor",
+    "password_hash": "owner123",
+    "role": "owner",
+    "name": "Tanvir Tanim",
+    "owned_venue_id": "indoor_park"
+  },
+  {
+    "username": "customer",
+    "password_hash": "customer123",
+    "role": "customer",
+    "name": "Regular Customer",
+    "phone": "01712345678"
+  }
+]

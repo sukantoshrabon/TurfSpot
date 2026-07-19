@@ -1,5 +1,5 @@
 /**
- * TurfBook Client Script
+ * TurfSpot Client Script
  * Handles date picker restrictions, dynamic time-slot generation,
  * validation, and transparent ajax file submissions.
  */

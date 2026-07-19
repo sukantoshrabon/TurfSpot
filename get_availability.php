@@ -1,6 +1,6 @@
 <?php
 /**
- * TurfBook Availability Checker API (Ajax Endpoint)
+ * TurfSpot Availability Checker API (Ajax Endpoint)
  * Returns status (available, booked, permanent) for all daily hourly slots.
  */
 
